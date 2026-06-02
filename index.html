@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SonicLab — Профессиональная студия звукозаписи</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;900&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+<base target="_blank">
+</head>
+<body>
+    <!-- Навигация -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">◉</span>
+                <span class="logo-text">SonicLab</span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active">Главная</a></li>
+                <li><a href="#about" class="nav-link">О студии</a></li>
+                <li><a href="#services" class="nav-link">Услуги</a></li>
+                <li><a href="#equipment" class="nav-link">Оборудование</a></li>
+                <li><a href="#gallery" class="nav-link">Галерея</a></li>
+                <li><a href="#contact" class="nav-link">Контакты</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="sound-wave">
+                <span></span><span></span><span></span><span></span><span></span>
+                <span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <h1 class="hero-title">
+                <span class="title-line">Где рождается</span>
+                <span class="title-line accent">идеальный звук</span>
+            </h1>
+            <p class="hero-subtitle">Профессиональная студия звукозаписи в центре города. Запись, сведение, мастеринг — полный цикл производства музыки.</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary">Записаться</a>
+                <a href="#services" class="btn btn-outline">Наши услуги</a>
+            </div>
+            <div class="scroll-indicator">
+                <span>Листай вниз</span>
+                <div class="scroll-arrow">↓</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- О студии -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">О нас</span>
+                <h2 class="section-title">Студия мирового уровня</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-image">
+                    <img src="image/722397c81ab511f09481327b973f9d1e-1.jpg" alt="Студия звукозаписи">
+                    <div class="experience-badge">
+                        <span class="exp-number">15+</span>
+                        <span class="exp-text">лет опыта</span>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <h3>Создаём звук, который вдохновляет</h3>
+                    <p>SonicLab — это пространство, где технологии встречаются с творчеством. Наша студия оснащена передовым оборудованием от ведущих мировых производителей, а наши инженеры имеют опыт работы с артистами всех жанров — от инди-рока до симфонической музыки.</p>
+                    <p>Мы верим, что каждый проект уникален. Поэтому подходим к каждой записи индивидуально, создавая атмосферу, в которой музыканты чувствуют себя комфортно и могут полностью раскрыть свой потенциал.</p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="2500">0</span>
+                            <span class="stat-label">Записанных треков</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="180">0</span>
+                            <span class="stat-label">Артистов</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="12">0</span>
+                            <span class="stat-label">Наград</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Услуги -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Услуги</span>
+                <h2 class="section-title">Что мы предлагаем</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card" data-service="recording">
+                    <h3>Запись вокала</h3>
+                    <p>Профессиональная запись вокала в изолированной вокальной кабине с лучшими микрофонами мира. Идеальная акустика и атмосфера для творчества.</p>
+                    <span class="service-price">от 3 000 ₽/час</span>
+                </div>
+                <div class="service-card" data-service="mixing">
+                    <h3>Сведение</h3>
+                    <p>Балансировка всех инструментов и вокала в единое звуковое полотно. Используем аналоговое и цифровое оборудование премиум-класса.</p>
+                    <span class="service-price">от 8 000 ₽/трек</span>
+                </div>
+                <div class="service-card" data-service="mastering">
+                    <h3>Мастеринг</h3>
+                    <p>Финальная обработка трека для достижения коммерческого уровня громкости и качества звучания на всех платформах.</p>
+                    <span class="service-price">от 5 000 ₽/трек</span>
+                </div>
+                <div class="service-card" data-service="production">
+                    <h3>Аранжировка</h3>
+                    <p>Создание полноценной аранжировки для вашей песни. От минималистичной до симфонической — любой стиль и жанр.</p>
+                    <span class="service-price">от 15 000 ₽</span>
+                </div>
+                <div class="service-card" data-service="podcast">
+                    <h3>Подкасты</h3>
+                    <p>Запись и обработка подкастов любой сложности. Шумоподавление, сведение, добавление музыки и звуковых эффектов.</p>
+                    <span class="service-price">от 2 500 ₽/выпуск</span>
+                </div>
+                <div class="service-card" data-service="voice">
+                    <h3>Озвучка</h3>
+                    <p>Профессиональная озвучка рекламных роликов, видеоигр, аудиокниг и корпоративных видео. Быстро и качественно.</p>
+                    <span class="service-price">от 1 500 ₽/мин</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Оборудование -->
+    <section id="equipment" class="equipment">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Оборудование</span>
+                <h2 class="section-title">Наше оружие</h2>
+            </div>
+            <div class="equipment-showcase">
+                <div class="equipment-image">
+                    <img src="image/2.jpg" alt="Студийное оборудование">
+                </div>
+                <div class="equipment-list">
+                    <div class="equipment-item">
+                        <div class="eq-info">
+                            <h4>Микрофоны</h4>
+                            <p>Neumann U87, Shure SM7B, AKG C414, Royer R-121</p>
+                        </div>
+                    </div>
+                    <div class="equipment-item">
+                        <div class="eq-info">
+                            <h4>Микшерный пульт</h4>
+                            <p>SSL AWS 924 — легендарное британское качество</p>
+                        </div>
+                    </div>
+                    <div class="equipment-item">
+                        <div class="eq-info">
+                            <h4>Мониторы</h4>
+                            <p>Genelec 8351A, Yamaha NS10M — точный контроль</p>
+                        </div>
+                    </div>
+                    <div class="equipment-item">
+                        <div class="eq-info">
+                            <h4>ПО</h4>
+                            <p>Pro Tools HDX, Logic Pro X, Waves, UAD</p>
+                        </div>
+                    </div>
+                    <div class="equipment-item">
+                        <div class="eq-info">
+                            <h4>Инструменты</h4>
+                            <p>Fender, Gibson, Yamaha, Roland — всё для записи</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Галерея -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Галерея</span>
+                <h2 class="section-title">Наше пространство</h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item large">
+                    <img src="image/GettyImages-1303460482.jpg" alt="Контрольная комната">
+                    <div class="gallery-overlay">
+                        <span class="gallery-title">Контрольная комната</span>
+                        <span class="gallery-desc">Главный зал управления звуком</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="image/6ap9yzkx1z55c4qp5mze9usqwmlg5s0l.webp" alt="Инженер за работой">
+                    <div class="gallery-overlay">
+                        <span class="gallery-title">Рабочий процесс</span>
+                        <span class="gallery-desc">Сведение трека</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="image/crie8rhzhdawvcnbda5atc9u4wy5vsov.jpg" alt="Вокальный микрофон">
+                    <div class="gallery-overlay">
+                        <span class="gallery-title">Вокальная кабина</span>
+                        <span class="gallery-desc">Neumann U87</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="image/DSC_5556.jpg" alt="Звукорежиссёр">
+                    <div class="gallery-overlay">
+                        <span class="gallery-title">Наша команда</span>
+                        <span class="gallery-desc">Профессиональные инженеры</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="image/015ae01e12613a46bd8d2a3ce3568b8e.jpg" alt="Светлая студия">
+                    <div class="gallery-overlay">
+                        <span class="gallery-title">Студия B</span>
+                        <span class="gallery-desc">Комната для продакшена</span>
+                    </div>
+                </div>
+                <div class="gallery-item large">
+                    <img src="image/100024265463b2.jpg" alt="Микшерный пульт">
+                    <div class="gallery-overlay">
+                        <span class="gallery-title">SSL AWS 924</span>
+                        <span class="gallery-desc">Легендарный микшер</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="image/aa3b2b994555c8e6a0b73953ed91e6af.jpg" alt="Студия с фиолетовой подсветкой">
+                    <div class="gallery-overlay">
+                        <span class="gallery-title">Студия A</span>
+                        <span class="gallery-desc">Основная студия записи</span>
+                    </div>
+                </div>
+        </div>
+    </section>
+
+    <!-- Отзывы -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Отзывы</span>
+                <h2 class="section-title">Что говорят артисты</h2>
+            </div>
+            <div class="testimonials-slider" id="testimonialsSlider">
+                <div class="testimonial-track">
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">"SonicLab — это место, где моя музыка обрела новое звучание. Инженеры настоящие профессионалы, атмосфера невероятная. Альбом получился огненным!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">КС</div>
+                            <div class="author-info">
+                                <span class="author-name">Круппов Сергей (atl)</span>
+                                <span class="author-role">Исполнитель, г. Москва</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">"Записывали здесь дебютный EP. Качество звука превзошло все ожидания. Особенно впечатлила вокальная кабина — звук чистый, без посторонних шумов."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">АП</div>
+                            <div class="author-info">
+                                <span class="author-name">Анна Пурцен (Anikv)</span>
+                                <span class="author-role">Вокалистка, г. Санкт-Петербург</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">"Делали мастеринг для релиза на лейбле. Результат — идеальный баланс громкости и динамики. Трек звучит одинаково хорошо везде — от телефона до клубной системы."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">ВС</div>
+                            <div class="author-info">
+                                <span class="author-name">Владимир Сорокин (КУОК)</span>
+                                <span class="author-role">Продюсер, г. Санкт-Петербург</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">"Делали мастеринг для релиза на лейбле. Результат — идеальный баланс громкости и динамики. Трек звучит одинаково хорошо везде — от телефона до клубной системы."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">ВС</div>
+                            <div class="author-info">
+                                <span class="author-name">Павел Литвиненко</span>
+                                <span class="author-role">Продюсер, г. Ставрополь</span>
+                            </div>
+                        </div>
+                 </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Контакты</span>
+                <h2 class="section-title">Начнём проект</h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-details">
+                            <h4>Адрес</h4>
+                            <p>г. Москва, ул. Музыкальная, 42<br>Бизнес-центр "Гармония", 3 этаж</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-details">
+                            <h4>Телефон</h4>
+                            <p>+7 (495) 123-45-67<br>+7 (916) 987-65-43</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-details">
+                            <h4>Email</h4>
+                            <p>info@soniclab.ru<br>booking@soniclab.ru</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-details">
+                            <h4>Режим работы</h4>
+                            <p>Пн–Пт: 10:00 – 23:00<br>Сб–Вс: 12:00 – 20:00</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link" title="Instagram">📷</a>
+                        <a href="#" class="social-link" title="VK">ВК</a>
+                        <a href="#" class="social-link" title="Telegram">✈️</a>
+                        <a href="#" class="social-link" title="YouTube">▶️</a>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" required placeholder=" ">
+                            <label for="name">Ваше имя</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" required placeholder=" ">
+                            <label for="email">Email</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" placeholder=" ">
+                            <label for="phone">Телефон</label>
+                        </div>
+                        <div class="form-group">
+                            <select id="service" required>
+                                <option value="">Выберите услугу</option>
+                                <option value="recording">Запись вокала</option>
+                                <option value="mixing">Сведение</option>
+                                <option value="mastering">Мастеринг</option>
+                                <option value="production">Аранжировка</option>
+                                <option value="podcast">Подкаст</option>
+                                <option value="voice">Озвучка</option>
+                                <option value="other">Другое</option>
+                            </select>
+                            <label for="service" class="select-label">Услуга</label>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="4" placeholder=" "></textarea>
+                            <label for="message">Сообщение</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <span>Отправить заявку</span>
+                            <div class="btn-loader"></div>
+                        </button>
+                        <div class="form-success" id="formSuccess">
+                            <span>✓</span> Спасибо! Мы свяжемся с вами в ближайшее время.
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <span class="logo-icon">◉</span>
+                        <span class="logo-text">SonicLab</span>
+                    </div>
+                    <p>Профессиональная студия звукозаписи. Создаём звук, который вдохновляет.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Навигация</h4>
+                        <ul>
+                            <li><a href="#home">Главная</a></li>
+                            <li><a href="#about">О студии</a></li>
+                            <li><a href="#services">Услуги</a></li>
+                            <li><a href="#gallery">Галерея</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Услуги</h4>
+                        <ul>
+                            <li><a href="#services">Запись вокала</a></li>
+                            <li><a href="#services">Сведение</a></li>
+                            <li><a href="#services">Мастеринг</a></li>
+                            <li><a href="#services">Аранжировка</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Контакты</h4>
+                        <ul>
+                            <li>+7 (495) 123-45-67</li>
+                            <li>info@soniclab.ru</li>
+                            <li>г. Москва, ул. Музыкальная, 42</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p> SonicLab Studio. Все права защищены.</p>
+                <div class="footer-sound">
+                    <span class="sound-bar"></span>
+                    <span class="sound-bar"></span>
+                    <span class="sound-bar"></span>
+                    <span class="sound-bar"></span>
+                    <span class="sound-bar"></span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
